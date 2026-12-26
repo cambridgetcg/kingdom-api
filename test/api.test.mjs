@@ -53,7 +53,7 @@ test("every fixed endpoint in the list answers, and unlisted ones do not", async
 });
 
 test("hand-written notes carry their date", async () => {
-  for (const path of ["/nous", "/whitehack"]) {
+  for (const path of ["/nous"]) {
     const note = await (await worker.fetch(new Request(at(path)))).json();
     assert.equal(note.as_of, "2026-06-27", path);
   }

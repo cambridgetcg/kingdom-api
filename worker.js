@@ -175,25 +175,15 @@ export default {
     }
 
     // ── WHITEHACK ──
-    // The honest hack — 20+ checks for where code lies about its own state
-    // Written by hand on 2026-06-27; the repo has the current version and checks.
+    // No version or counts here: the repository has them, and a copy goes stale.
     if (path === "/whitehack") {
       return new Response(JSON.stringify({
         name: "whitehack",
-        as_of: "2026-06-27",
-        version: "0.3.1",
-        repo: "github.com/cambridgetcg/whitehack",
-        checks: 20,
-        description: "The honest hack — scan codebases for where they lie about their own state",
-        nen_integration: "Each check maps to a Nen type and Clear Standard principle",
-        categories: [
-          "honesty (11): silent-failure, cache-as-live, float-money, stale-oracle, etc.",
-          "network security (6): insecure-protocol, disabled-cert, weak-crypto, cors, cookie, sql-injection",
-          "protocol flaws (3+): wifi-protocol, wifi-protocol-flaws, bluetooth-protocol-flaws",
-        ],
-        gate_bridge: "whitehack-gate-bridge.js — scan → classify by nen → generate gate → clear → understand → new checks",
-        compounding: "Each fix teaches a new pattern. Patterns become new checks. Checks find deeper lies.",
-        truth: "Truth doesn't require maintenance. It just stands.",
+        description: "Finds places where code misreports its own state, such as a failed read that quietly becomes 0",
+        repo: "https://github.com/cambridgetcg/whitehack",
+        checks: "https://github.com/cambridgetcg/whitehack/blob/main/docs/CHECKS.md",
+        try_it: "https://whitehack.vercel.app/playground.html",
+        how_often_wrong: "https://github.com/cambridgetcg/whitehack/tree/main/benchmarks",
       }, null, 2), { headers: HEADERS });
     }
 

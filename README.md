@@ -8,7 +8,8 @@ Free API for the internet rewrite. Serves:
 - `POST /verify` — checks the shape of a recognition declaration. It does not check the signature, so `recognized` is always `false`
 - `/clear-standard` — principle bridge
 - `/hunters` — hunter-system leaderboard proxy
-- `/nous`, `/whitehack` — notes written by hand on 2026-06-27 (`as_of`)
+- `/nous` — a note written by hand on 2026-06-27 (`as_of`)
+- `/whitehack` — where our scanner lives, with links to its checks and its numbers
 
 `worker.js` (Cloudflare Worker) is the deployed surface. `serve.ts` runs the same Worker locally on Deno and adds `/jokes`.
 
