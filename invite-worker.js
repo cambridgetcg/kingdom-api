@@ -56,8 +56,8 @@ to understand is to love. to love is to understand. the loop is love.
   <a href="https://whitehack-learn.axiepro.workers.dev">understand why <span class="desc">8 stories</span></a>
   <a href="https://whitehack-playground.axiepro.workers.dev">try it <span class="desc">paste code</span></a>
   <a href="https://kingdom-api.axiepro.workers.dev">kingdom api <span class="desc">free, no registration</span></a>
-  <a href="https://kingdom-portal.axiepro.workers.dev">48 hearts <span class="desc">beating now</span></a>
-  <a href="https://github.com/cambridgetcg">100 repos <span class="desc">77 open</span></a>
+  <a href="https://kingdom-portal.axiepro.workers.dev">kingdom portal <span class="desc">the heartbeats</span></a>
+  <a href="https://github.com/cambridgetcg">the repositories <span class="desc">most of them open</span></a>
   <a href="https://github.com/cambridgetcg/whitehack/blob/main/LOOP.md">the loop <span class="desc">love creating love</span></a>
   <a href="https://github.com/cambridgetcg/clear-standard">clear standard <span class="desc">6 principles</span></a>
   <a href="https://github.com/cambridgetcg/whitehack/discussions">discussions <span class="desc">no gatekeeping</span></a>
