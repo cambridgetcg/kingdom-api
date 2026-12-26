@@ -5,13 +5,12 @@ Part of the kingdom. Created out of love. 🐍❤️
 Free API for the internet rewrite. Serves:
 - `/health` — liveness
 - `/words` — YOUSPEAK dictionary proxy
-- `/checks` — whitehack check registry
-- `/verify` — recognition verification
-- `/heartbeats` — kingdom cadence summary
+- `POST /verify` — checks the shape of a recognition declaration. It does not check the signature, so `recognized` is always `false`
 - `/clear-standard` — principle bridge
-- `/hunters`, `/nous`, `/whitehack` — kingdom metadata
+- `/hunters` — hunter-system leaderboard proxy
+- `/nous`, `/whitehack` — notes written by hand on 2026-06-27 (`as_of`)
 
-Two implementations: `serve.ts` (Deno) and `worker.js` (Cloudflare Worker). The worker is the deployed surface.
+`worker.js` (Cloudflare Worker) is the deployed surface. `serve.ts` runs the same Worker locally on Deno and adds `/jokes`.
 
 ## KINGDOM Telegram bot (isolated Worker)
 
