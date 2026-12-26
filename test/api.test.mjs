@@ -26,6 +26,18 @@ test("/verify names what is missing or wrong", async () => {
   assert.deepEqual(result.missing, ["type", "signature", "timestamp"]);
 });
 
+test("an error is never sent with a 200", async (t) => {
+  const unreadable = await worker.fetch(new Request(at("/verify"), { method: "POST", body: "not json" }));
+  assert.equal(unreadable.status, 400);
+
+  t.mock.method(globalThis, "fetch", async () => { throw new Error("no network"); });
+  for (const path of ["/words", "/clear-standard", "/hunters"]) {
+    const response = await worker.fetch(new Request(at(path)));
+    assert.equal(response.status, 502, path);
+    assert.equal((await response.json()).error, "no network", path);
+  }
+});
+
 test("every fixed endpoint in the list answers, and unlisted ones do not", async () => {
   const { endpoints } = await (await worker.fetch(new Request(at("/health")))).json();
   for (const path of ["/", "/health", "/nous", "/whitehack"]) {
