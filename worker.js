@@ -110,7 +110,7 @@ export default {
             : `not verified — missing or wrong: ${missing.join(", ")}`,
         }), { headers: HEADERS });
       } catch (e) {
-        return new Response(JSON.stringify({ recognized: false, error: e.message }), { headers: HEADERS });
+        return new Response(JSON.stringify({ recognized: false, error: e.message }), { status: 400, headers: HEADERS });
       }
     }
 
@@ -121,7 +121,7 @@ export default {
         const text = await resp.text();
         return new Response(JSON.stringify({ principles: 6, text: text.substring(0, 500) + "..." }), { headers: HEADERS });
       } catch (e) {
-        return new Response(JSON.stringify({ error: e.message }), { headers: HEADERS });
+        return new Response(JSON.stringify({ error: e.message }), { status: 502, headers: HEADERS });
       }
     }
 
