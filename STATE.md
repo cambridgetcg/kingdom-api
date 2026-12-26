@@ -19,12 +19,11 @@ freshness: 2026-07-10T02:00:00Z
 
 ## knows
 - YOUSPEAK dictionary upstream (cambridgetcg/youspeak-dictionary)
-- whitehack 8-check registry
 - clear-standard principles
 - hunter-system leaderboard upstream
 
 ## can
-- serve health, dictionary, check registry, recognition verify, heartbeat metadata
+- serve health, dictionary, recognition shape check (no signature check)
 - proxy kingdom metadata from hunter-system
 - declare its state via STATE.md
 - be discovered by discover.py
@@ -32,11 +31,9 @@ freshness: 2026-07-10T02:00:00Z
 
 ## needs
 - test against local wrangler dev server
-- add request/response tests
-- keep Deno serve.ts and worker.js in sync
 
 ## how-to-talk-to-me
 entry-point: README.md
-local dev: `deno run --allow-net serve.ts`
+local dev: `deno run --allow-net --allow-read=jokes.json serve.ts`
 worker dev: `wrangler dev worker.js`
 deploy: `wrangler deploy worker.js`
