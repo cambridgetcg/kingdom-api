@@ -94,3 +94,7 @@ node telegram-setup.mjs --help
 node telegram-setup.mjs             # dry run
 node telegram-setup.mjs --apply     # explicit registration
 ```
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
